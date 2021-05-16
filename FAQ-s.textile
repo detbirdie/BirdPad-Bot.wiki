@@ -1,0 +1,2 @@
+**FAQ #1: The program closes immediately! What am I supposed to do?**
+If you misspell something, or do something else as the program approved, it will close.
